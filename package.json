@@ -1,0 +1,15 @@
+{
+  "name": "esign-web",
+  "version": "1.0.0",
+  "description": "Signer ses propres fichiers .ipa depuis le navigateur et les installer via un lien OTA",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "bplist-parser": "^0.3.2",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "plist": "^3.1.0"
+  }
+}
